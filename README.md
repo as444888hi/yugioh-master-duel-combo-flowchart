@@ -69,3 +69,4 @@ python flowchart_tool.py ../deck.json
 
 - 卡图、JSON 数据、生成的 PNG/HTML 都不入库（见 `.gitignore`），由工具按卡号现下现生成。
 - `make_elbow.py` 顶部内嵌的 `routes` 是示例数据，走工具时**不读它**，只有单独运行该脚本才用。
+- （把工具和手册以及展开流程发给ai让他自己干就行，本工具为ai制作）
